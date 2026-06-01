@@ -1,0 +1,3 @@
+Control Area,Control Objective,Current State,Required Action,System/Owner
+HRMS Access Control,Only authorized users access data,Not Implemented,Configure RBAC,HRMS/IT
+HRMS Encryption,Sensitive data encrypted,Partially,Audit current encryption,HRMS/IT

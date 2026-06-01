@@ -1,0 +1,5 @@
+Sr,Risk Area,Current Risk Level,DPDPA Violation Likelihood,Potential Penalty,Affected Data,Mitigation Control,Owner,Timeline
+1,Recruitment: Lack of Consent & Privacy Notice,High,Very High,₹500M-₹2.5B,"CVs, Contact, Test scores",Update job forms with standalone privacy notice & explicit checkbox,Recruitment Lead,Apr 2026
+2,Recruitment: Indefinite Candidate Data Retention,High,High,₹500M-₹2.5B,"Candidate CVs, Interview data",Implement 90-day auto-deletion for rejected candidates; Consent for talent pool,Recruitment/IT,Aug 2026
+3,Payroll: Unapproved HR Admin Access to Salary,Critical,Very High,₹500M-₹2.5B,"Salary, Bank account, Tax data",Implement RBAC; Disable HR admin access to payroll data immediately,IT/HR,Jun 2026
+4,Payroll: Bank Details Not Encrypted,Critical,Very High,₹500M-₹2.5B,"Bank account numbers, IFSC codes",Encrypt bank data at rest & transit in HRMS & payroll systems,IT/CISO,Jul 2026
